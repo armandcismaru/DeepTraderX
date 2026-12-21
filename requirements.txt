@@ -10,5 +10,5 @@ tensorflow-metal==1.2.0; platform_system == "Darwin" and platform_machine == "ar
 tensorflow==2.15.0; platform_system != "Darwin" or platform_machine != "arm64"
 pylint==4.2.0
 boto3>=1.44.23
-black==26.10.1
+black==26.12.0
 seaborn>=0.13.2
